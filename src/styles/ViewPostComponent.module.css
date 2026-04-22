@@ -1,0 +1,11 @@
+
+.Sort{
+    display: flex;
+    gap: 10px;
+}
+
+.Posts{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
